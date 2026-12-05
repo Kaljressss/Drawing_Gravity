@@ -1,0 +1,30 @@
+﻿  Scoreboard.cpp
+  Settings.cpp
+  imgui_impl_glfw.cpp
+  imgui_impl_opengl3.cpp
+  imgui.cpp
+  imgui_demo.cpp
+  imgui_draw.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  KeyboardController.cpp
+  MouseController.cpp
+  Collider.cpp
+  CollisionManager.cpp
+  Entity2D.cpp
+  Entity3D.cpp
+  IDGenerator.cpp
+  LevelOfDetails.cpp
+  Mesh.cpp
+  MeshBuilder.cpp
+  SpriteAnimation.cpp
+  Generating Code...
+  Compiling...
+  ShaderManager.cpp
+  ImageLoader.cpp
+  LoadOBJ.cpp
+  FPSCounter.cpp
+  StopWatch.cpp
+  TimeOfTheDay.cpp
+  Generating Code...
+  Library.vcxproj -> C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\Debug\Library.lib

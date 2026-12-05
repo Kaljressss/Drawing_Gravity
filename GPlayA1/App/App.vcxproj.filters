@@ -1,0 +1,284 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Scene2D">
+      <UniqueIdentifier>{a357a60d-f2e7-4675-b29d-d35641c7a73c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TentacleMonster">
+      <UniqueIdentifier>{cf9949ea-0570-472d-87bf-562b937053e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pathfinding">
+      <UniqueIdentifier>{865b45c2-2f7f-49ec-a27b-78c92c49939a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Math">
+      <UniqueIdentifier>{daec9699-7432-4262-8fe4-57713d69a7c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Player">
+      <UniqueIdentifier>{1ec19ea2-398f-48bb-9b70-4f4cc3f57d04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Procedural Animations">
+      <UniqueIdentifier>{982b834b-404f-44ad-a93e-15911e1f5ef3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Procedural Animations\Fabrik">
+      <UniqueIdentifier>{047d20cf-3e03-4782-91ab-e2aea1c81588}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Procedural Animations\IK">
+      <UniqueIdentifier>{21eb16a0-b38a-49d9-9240-dcef0929423a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NeuralNetwork">
+      <UniqueIdentifier>{355148f0-2ef5-4bae-af13-f81bc18c0e7e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ThreadPool">
+      <UniqueIdentifier>{1d59e03a-707b-40a5-aa5d-aaa909a66e3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ImageInput">
+      <UniqueIdentifier>{ba586f58-9081-4992-84cb-c366fd9af9d8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Chain">
+      <UniqueIdentifier>{42411dcd-29fa-4cf0-9b0b-2e49e41689fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Key">
+      <UniqueIdentifier>{e7ad6dd8-af9b-4ce7-9bbb-cdbd0838464f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BreakableBlock">
+      <UniqueIdentifier>{2a8708e1-4032-4b5e-ba9f-b35360685e1b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\Application.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Scene2D.cpp">
+      <Filter>Scene2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Map2D.cpp">
+      <Filter>Scene2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Physics2D.cpp">
+      <Filter>Scene2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\GUI_Scene2D.cpp">
+      <Filter>Scene2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\InventoryItem.cpp">
+      <Filter>Scene2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\InventoryManager.cpp">
+      <Filter>Scene2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\GameManager.cpp">
+      <Filter>Scene2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Projectile2D.cpp">
+      <Filter>Scene2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\ProjectileManager2D.cpp">
+      <Filter>Scene2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\TentacleMonster\Tentacle.cpp">
+      <Filter>TentacleMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\TentacleMonster\TentacleMonster.cpp">
+      <Filter>TentacleMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\TentacleMonster\TentacleLink.cpp">
+      <Filter>TentacleMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Pathfinding\Pathfinder.cpp">
+      <Filter>Pathfinding</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Player\PlayerSegment.cpp">
+      <Filter>Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Player2D.cpp">
+      <Filter>Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Player\PlayerBody.cpp">
+      <Filter>Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Procedural Animations\FabrikChain.cpp">
+      <Filter>Procedural Animations\Fabrik</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Procedural Animations\FabrikNode.cpp">
+      <Filter>Procedural Animations\Fabrik</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Procedural Animations\IKChain.cpp">
+      <Filter>Procedural Animations\IK</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Procedural Animations\IKLink.cpp">
+      <Filter>Procedural Animations\IK</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Procedural Animations\IKChain .cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Player\PlayerBone.cpp">
+      <Filter>Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Player\PlayerLimb.cpp">
+      <Filter>Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\NeuralNetwork\Layers.cpp">
+      <Filter>NeuralNetwork</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp">
+      <Filter>NeuralNetwork</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\NeuralNetwork\Nodes.cpp">
+      <Filter>NeuralNetwork</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\NeuralNetwork\Math.cpp">
+      <Filter>NeuralNetwork</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Threads\ThreadPool.cpp">
+      <Filter>ThreadPool</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\ImageInput\ImageInput.cpp">
+      <Filter>ImageInput</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\GravityManager.cpp">
+      <Filter>Scene2D</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Chain\ChainSpawner.cpp">
+      <Filter>Chain</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Chain\Chain.cpp">
+      <Filter>Chain</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\Chain\ChainLink.cpp">
+      <Filter>Chain</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\KeyManager.cpp">
+      <Filter>Key</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene2D\BreakableObjManager.cpp">
+      <Filter>BreakableBlock</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Source\Application.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Scene2D.h">
+      <Filter>Scene2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Map2D.h">
+      <Filter>Scene2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Physics2D.h">
+      <Filter>Scene2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\GUI_Scene2D.h">
+      <Filter>Scene2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\InventoryItem.h">
+      <Filter>Scene2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\InventoryManager.h">
+      <Filter>Scene2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\GameManager.h">
+      <Filter>Scene2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Projectile2D.h">
+      <Filter>Scene2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\ProjectileManager2D.h">
+      <Filter>Scene2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\ShootStatus.h">
+      <Filter>Scene2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\TentacleMonster\Tentacle.h">
+      <Filter>TentacleMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\TentacleMonster\TentacleLink.h">
+      <Filter>TentacleMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\TentacleMonster\TentacleMonster.h">
+      <Filter>TentacleMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Pathfinding\Pathfinder.h">
+      <Filter>Pathfinding</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Player\PlayerSegment.h">
+      <Filter>Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Player2D.h">
+      <Filter>Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Player\PlayerBody.h">
+      <Filter>Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Procedural Animations\FabrikChain.h">
+      <Filter>Procedural Animations\Fabrik</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Procedural Animations\FabrikNode.h">
+      <Filter>Procedural Animations\Fabrik</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Procedural Animations\IKChain.h">
+      <Filter>Procedural Animations\IK</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Procedural Animations\IKLink.h">
+      <Filter>Procedural Animations\IK</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Player\PlayerBone.h">
+      <Filter>Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Player\PlayerLimb.h">
+      <Filter>Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\NeuralNetwork\Layers.h">
+      <Filter>NeuralNetwork</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\NeuralNetwork\NeuralNetwork.h">
+      <Filter>NeuralNetwork</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\NeuralNetwork\Nodes.h">
+      <Filter>NeuralNetwork</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\NeuralNetwork\json\json.hpp">
+      <Filter>NeuralNetwork</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\NeuralNetwork\ParseNPY.h">
+      <Filter>NeuralNetwork</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\NeuralNetwork\Math.h">
+      <Filter>NeuralNetwork</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Threads\ThreadPool.h">
+      <Filter>ThreadPool</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\ImageInput\ImageInput.h">
+      <Filter>ImageInput</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\GravityManager.h">
+      <Filter>Scene2D</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Chain\Chain.h">
+      <Filter>Chain</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Chain\ChainSpawner.h">
+      <Filter>Chain</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\Chain\ChainLink.h">
+      <Filter>Chain</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\KeyManager.h">
+      <Filter>Key</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene2D\BreakableObjManager.h">
+      <Filter>BreakableBlock</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

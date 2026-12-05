@@ -1,0 +1,358 @@
+﻿  Application.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Application.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Application.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Math.h(33,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Application.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.h(53,19): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Application.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(24,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Application.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(32,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Application.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(48,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Application.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\ParseNPY.h(42,33): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Application.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Application.cpp(79,24): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Application.cpp(80,24): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  main.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\ParseNPY.h(42,33): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/main.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Math.h(33,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/main.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(24,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/main.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(32,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/main.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(48,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/main.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Threads\ThreadPool.h(16,25): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Source/main.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Threads\ThreadPool.h(17,21): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Source/main.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\main.cpp(74,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\main.cpp(75,22): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\main.cpp(77,23): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\main.cpp(83,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\main.cpp(209,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\main.cpp(214,22): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\main.cpp(217,23): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\main.cpp(229,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\main.cpp(234,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\main.cpp(236,22): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\main.cpp(302,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\main.cpp(323,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\main.cpp(433,22): warning C4018: '<': signed/unsigned mismatch
+  BreakableObjManager.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/BreakableObjManager.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/BreakableObjManager.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\BreakableObjManager.cpp(9,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\BreakableObjManager.cpp(19,21): warning C4018: '<': signed/unsigned mismatch
+  Chain.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Chain/Chain.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Chain/Chain.cpp')
+  
+  ChainLink.cpp
+  ChainSpawner.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Chain/ChainSpawner.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Chain/ChainSpawner.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Chain\ChainSpawner.cpp(13,23): warning C4018: '<': signed/unsigned mismatch
+  GameManager.cpp
+  GravityManager.cpp
+  GUI_Scene2D.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Math.h(33,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/GUI_Scene2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(24,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/GUI_Scene2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(32,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/GUI_Scene2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(48,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/GUI_Scene2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\ParseNPY.h(42,33): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/GUI_Scene2D.cpp')
+  
+  ImageInput.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Math.h(33,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/ImageInput/ImageInput.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(24,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/ImageInput/ImageInput.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(32,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/ImageInput/ImageInput.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(48,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/ImageInput/ImageInput.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\ParseNPY.h(42,33): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/ImageInput/ImageInput.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(97,16): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(103,14): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(107,17): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(135,14): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(140,17): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(210,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(367,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(368,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(403,12): warning C4018: '>=': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(403,34): warning C4018: '>=': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(409,22): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(429,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(431,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(434,12): warning C4018: '>=': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(434,34): warning C4018: '>=': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(463,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\ImageInput\ImageInput.cpp(464,21): warning C4018: '<': signed/unsigned mismatch
+  InventoryItem.cpp
+  InventoryManager.cpp
+  KeyManager.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/KeyManager.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/KeyManager.cpp')
+  
+  Map2D.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Map2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Map2D.cpp')
+  
+  Layers.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Math.h(33,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/NeuralNetwork/Layers.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(24,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/NeuralNetwork/Layers.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(32,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/NeuralNetwork/Layers.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(48,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/NeuralNetwork/Layers.cpp')
+  
+  Math.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Math.h(33,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/NeuralNetwork/Math.cpp')
+  
+  NeuralNetwork.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Math.h(33,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/NeuralNetwork/NeuralNetwork.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(24,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/NeuralNetwork/NeuralNetwork.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(32,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/NeuralNetwork/NeuralNetwork.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(48,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/NeuralNetwork/NeuralNetwork.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(18,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(37,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(48,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(57,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(113,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(114,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(162,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(179,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(182,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(189,23): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(209,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(219,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(221,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(223,22): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(235,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(237,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(250,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(251,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(252,22): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(266,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(271,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(274,22): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(283,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\NeuralNetwork.cpp(284,21): warning C4018: '<': signed/unsigned mismatch
+  Nodes.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Math.h(33,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/NeuralNetwork/Nodes.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Nodes.cpp(65,29): warning C4244: 'argument': conversion from 'unsigned int' to 'float', possible loss of data
+  Pathfinder.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Pathfinding/Pathfinder.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Pathfinding/Pathfinder.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.h(53,19): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Pathfinding/Pathfinder.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(21,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(24,22): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(36,21): warning C4244: 'argument': conversion from 'T' to 'const unsigned int', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(36,21): warning C4244:         with
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(36,21): warning C4244:         [
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(36,21): warning C4244:             T=float
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(36,21): warning C4244:         ]
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(36,28): warning C4244: 'argument': conversion from 'T' to 'const unsigned int', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(36,28): warning C4244:         with
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(36,28): warning C4244:         [
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(36,28): warning C4244:             T=float
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(36,28): warning C4244:         ]
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(37,9): warning C4244: 'argument': conversion from 'T' to 'const unsigned int', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(37,9): warning C4244:         with
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(37,9): warning C4244:         [
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(37,9): warning C4244:             T=float
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(37,9): warning C4244:         ]
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(37,16): warning C4244: 'argument': conversion from 'T' to 'const unsigned int', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(37,16): warning C4244:         with
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(37,16): warning C4244:         [
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(37,16): warning C4244:             T=float
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(37,16): warning C4244:         ]
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(43,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(53,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(54,15): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(84,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(85,21): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(113,20): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.cpp(121,90): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  Physics2D.cpp
+  Compiling...
+  Player2D.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Player2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Player2D.cpp')
+  
+  PlayerBody.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Player/PlayerBody.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Player/PlayerBody.cpp')
+  
+  PlayerBone.cpp
+  PlayerLimb.cpp
+  PlayerSegment.cpp
+  FabrikChain.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Procedural%20Animations/FabrikChain.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Procedural%20Animations/FabrikChain.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Procedural Animations\FabrikChain.cpp(87,23): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Procedural Animations\FabrikChain.cpp(144,8): warning C4101: 'dist': unreferenced local variable
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Procedural Animations\FabrikChain.cpp(249,23): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Procedural Animations\FabrikChain.cpp(250,22): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Procedural Animations\FabrikChain.cpp(252,30): warning C4244: '/=': conversion from 'double' to 'float', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Procedural Animations\FabrikChain.cpp(263,22): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Procedural Animations\FabrikChain.cpp(264,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Procedural Animations\FabrikChain.cpp(266,29): warning C4244: '/=': conversion from 'double' to 'float', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Procedural Animations\FabrikChain.cpp(276,22): warning C4018: '<': signed/unsigned mismatch
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Procedural Animations\FabrikChain.cpp(277,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Procedural Animations\FabrikChain.cpp(279,29): warning C4244: '/=': conversion from 'double' to 'float', possible loss of data
+  FabrikNode.cpp
+  IKChain .cpp
+  IKChain.cpp
+  IKLink.cpp
+  Projectile2D.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Projectile2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Projectile2D.cpp')
+  
+  ProjectileManager2D.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/ProjectileManager2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/ProjectileManager2D.cpp')
+  
+  Scene2D.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Scene2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Scene2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Math.h(33,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Scene2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.h(53,19): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Scene2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(24,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Scene2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(32,24): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Scene2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Layers.h(48,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Scene2D.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\ParseNPY.h(42,33): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/Scene2D.cpp')
+  
+  Tentacle.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Math.h(33,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/TentacleMonster/Tentacle.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\TentacleMonster\Tentacle.cpp(16,8): warning C4101: 'dist': unreferenced local variable
+  TentacleLink.cpp
+  TentacleMonster.cpp
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\NeuralNetwork\Math.h(33,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/TentacleMonster/TentacleMonster.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(161,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/TentacleMonster/TentacleMonster.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Map2D.h(164,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/TentacleMonster/TentacleMonster.cpp')
+  
+C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\App\Source\Scene2D\Pathfinding\Pathfinder.h(53,19): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source/Scene2D/TentacleMonster/TentacleMonster.cpp')
+  
+  ThreadPool.cpp
+  Generating code
+  5886 of 5941 functions (99.1%) were compiled, the rest were copied from previous compilation.
+    19 functions were new in current compilation
+    2 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  App.vcxproj -> C:\DOCS\C++\GPLAY A1\GPlayA1 - Copy - Copy\ReleaseBuild\App.exe
